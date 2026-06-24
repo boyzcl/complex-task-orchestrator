@@ -105,6 +105,16 @@ Examples of requests that should trigger this skill:
 - `Help me create a task-specific execution prompt before doing the work.`
 - `I want a clarify -> confirm -> execute -> self-review workflow for this task.`
 
+## Local Checks
+
+Before submitting changes, run:
+
+```bash
+bash scripts/check-repo.sh
+```
+
+It checks installer shell syntax, the project-level skill symlink, required files, and accidental local absolute paths in public repository files.
+
 ## Current Status
 
 This repository is publishable and usable now, but it is still evolving through real tasks.

@@ -108,6 +108,16 @@ bash /path/to/complex-task-orchestrator/scripts/install-claude-code-skill.sh
 - `先帮我生成当前任务的执行指令文档，再开始做。`
 - `我想要一套 clarify -> confirm -> execute -> self-review 的完整流程。`
 
+## 本地检查
+
+提交前可以运行仓库级检查：
+
+```bash
+bash scripts/check-repo.sh
+```
+
+它会检查安装脚本语法、项目级 Skill 符号链接、关键文件是否存在，以及公开文档中是否误写了本机绝对路径。
+
 ## 当前状态
 
 这个仓库现在已经可用、可安装、可公开发布，但还会继续通过真实任务迭代。

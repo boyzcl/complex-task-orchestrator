@@ -7,6 +7,14 @@ TARGET_DIR="${HOME}/.codex/skills"
 TARGET_SKILL_DIR="$TARGET_DIR/complex-task-orchestrator"
 
 mkdir -p "$TARGET_DIR"
+
+if [[ -e "$TARGET_SKILL_DIR" && ! -L "$TARGET_SKILL_DIR" ]]; then
+  echo "Refusing to replace non-symlink path:"
+  echo "  $TARGET_SKILL_DIR"
+  echo "Move or remove it, then rerun this installer."
+  exit 1
+fi
+
 ln -sfn "$SOURCE_SKILL_DIR" "$TARGET_SKILL_DIR"
 
 echo "Installed Codex skill:"
