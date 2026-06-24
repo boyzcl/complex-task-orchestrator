@@ -35,12 +35,12 @@
 
 项目里提供了一个安装脚本：
 
-- [install-claude-code-skill.sh](/Users/boyzcl/Documents/Complex_Task/scripts/install-claude-code-skill.sh)
+- [install-claude-code-skill.sh](../scripts/install-claude-code-skill.sh)
 
 运行方式：
 
 ```bash
-bash /Users/boyzcl/Documents/Complex_Task/scripts/install-claude-code-skill.sh
+bash scripts/install-claude-code-skill.sh
 ```
 
 它会把当前项目里的 Skill 以符号链接方式安装到：
